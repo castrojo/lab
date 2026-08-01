@@ -1,11 +1,11 @@
 {
   "schema_version": "v2",
-  "generated_at": "2026-07-30T19:03:05Z",
+  "generated_at": "2026-08-01T00:33:17Z",
   "generator": {
     "notebook": "notebooks/01_pass_rate_wilson.ipynb",
     "notebook_url": "https://factory.projectbluefin.io/methods/01_pass_rate_wilson.html",
-    "workflow_run_url": "https://github.com/projectbluefin/lab/actions/runs/30573057214",
-    "commit_sha": "578f84456863adf45fefe8ec2c9d508e699c81c8",
+    "workflow_run_url": "https://github.com/projectbluefin/lab/actions/runs/30675781104",
+    "commit_sha": "63af8701ac64b1a6ef84378a79a2ec18ffc5c053",
     "inputs_sha256": "41f17a460f30698e4da6dac8538fc305b9833c85e4a53b872a12022c413df19e",
     "library_versions": {
       "statsmodels": "0.14.6",
